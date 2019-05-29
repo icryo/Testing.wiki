@@ -1,7 +1,4 @@
 
-### Disable Windows Defender:
-
-`powershell Set-MpPreference -DisableRealtimeMonitoring $true`
 
 ### SID Hopping:
 
