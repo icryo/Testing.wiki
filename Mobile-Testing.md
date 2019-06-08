@@ -2,14 +2,15 @@
 A total ripoff of someone else's cheatsheet
 
 ## MOBSF
+### Static
 git clone https://github.com/MobSF/Mobile-Security-Framework-MobSF.git
 cd Mobile-Security-Framework-MobSF
 docker build -t mobsf .
 docker run -it -p 8000:8000 mobsf
 This will run MobSF at 0.0.0.0:8000
-
-
-
+### Dynamic - with rooted physical phone
+In MobSF/settings.py, set ANDROID_DYNAMIC_ANALYZER = "MobSF_REAL_DEVICE"
+Set DEVICE_IP and DEVICE_ADB_PORT with the IP and PORT that you got from WiFi ADB
 ## ADB Cheatsheet
 Download adb http://adbdriver.com/downloads/ or you can using adb as default from Android Studio.
 
