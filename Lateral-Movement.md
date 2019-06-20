@@ -43,3 +43,5 @@
 
 ### WINRM Shell
 https://github.com/Alamot/code-snippets/blob/master/winrm/winrm_shell.rb
+
+### Note if you're using overpassthehash use the /aes256: flag when dealing with ATA, otherwise it results in an encryption downgrade alert.
