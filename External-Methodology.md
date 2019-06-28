@@ -7,3 +7,6 @@
 
 
 # Phishing
+
+Check for spoofing
+https://github.com/BishopFox/spoofcheck
