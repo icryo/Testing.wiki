@@ -3,7 +3,8 @@
 
 ![](https://pentester.land/assets/img/cheatsheets/compilation-of-recon-workflows/lazyrecon-workflow.png)
 
-### 
+### Metadata
+Foca
 
 
 # Phishing
